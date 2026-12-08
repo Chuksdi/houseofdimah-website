@@ -34,17 +34,17 @@ const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: SI
 
 const sectors = 'Our experience spans education, sports nutrition, finance and healthcare.'.split(' ');
 const steps = [
-  { n: '01', h: 'Understand', p: 'We learn your business, people and customers, so we can speak for you.', eg: 'e.g. interviews, audit, research', ph: ['a', 'Workshop with the founder', 'whiteboard, sticky notes'], alt: "Two people across a café table, hands round their coffee cups, mid-conversation" },
-  { n: '02', h: 'Plan', p: 'A plan built around your story and sized to what you need: <br>what to say, where, and what it should achieve.', eg: 'e.g. story, content calendar, launch plan', ph: ['b', 'The quarter on one wall', 'plan, calendar, priorities'], mw: '64ch', alt: "A hand putting up sticky notes on a colour-coded planning board" },
-  { n: '03', h: 'Create', p: "We write, design, shoot and edit. You're part of it where it helps, <br>and nothing goes out without your yes.", eg: 'e.g. identity, shoots, site build', ph: ['c', 'Behind the scenes', 'shoot day, design on screen'], mw: '72ch', alt: "A photographer shooting a client in a bright studio, a close-up of her face on the camera screen" },
-  { n: '04', h: 'Publish', p: 'Posted on schedule, on brand, across the channels <br>that matter to you.', eg: 'Social, site, print', ph: ['b', 'It goes live', 'post, launch, campaign'], mw: '64ch', alt: "A phone of social media apps on a wooden table beside a coffee" },
-  { n: '05', h: 'Learn', p: 'A regular review of what worked, and how the plan moves with it.', eg: 'e.g. review, next steps', ph: ['a', 'The review', "what worked, what's next"], alt: "A team round a table seen from above, reviewing printed work together" },
+  { n: '01', h: 'Understand', p: 'We learn your business, people and customers, <br>and check your team knows what the company stands for.', eg: 'e.g. interviews, team workshops, audit', ph: ['a', 'Workshop with the founder', 'whiteboard, sticky notes'], mw: '64ch', alt: "Two people across a café table, hands round their coffee cups, mid-conversation" },
+  { n: '02', h: 'Plan', p: 'A plan built around your people and your story, sized to what you need. <br>What to say, who says it, where, and what it should achieve.', eg: 'e.g. story, content calendar, launch plan', ph: ['b', 'The quarter on one wall', 'plan, calendar, priorities'], mw: '64ch', alt: "A hand putting up sticky notes on a colour-coded planning board" },
+  { n: '03', h: 'Create', p: "We write, design, shoot and edit, using stories from across your team, <br>and nothing goes out without your yes.", eg: 'e.g. identity, shoots, site build', ph: ['c', 'Behind the scenes', 'shoot day, design on screen'], mw: '72ch', alt: "A photographer shooting a client in a bright studio, a close-up of her face on the camera screen" },
+  { n: '04', h: 'Publish', p: 'Shared on brand by us and by your team, across the channels <br>that matter to you.', eg: 'Social, site, print, sales decks', ph: ['b', 'It goes live', 'post, launch, campaign'], mw: '64ch', alt: "A phone of social media apps on a wooden table beside a coffee" },
+  { n: '05', h: 'Learn', p: 'A regular review of what worked, and training that helps <br>your team tell the story with more confidence.', eg: 'e.g. review, team training, next steps', ph: ['a', 'The review', "what worked, what's next"], mw: '64ch', alt: "A team round a table seen from above, reviewing printed work together" },
 ];
 const days = [
   ['Day 1', 'Welcome', 'Agreement signed, a direct line to the team, access to your accounts.'],
-  ['Week 1', 'Discovery', 'We interview you and your team and walk your business.'],
+  ['Week 1', 'Discovery', 'We meet you and your team, walk your business and check everyone knows where it’s heading.'],
   ['Week 2', 'The plan', 'A three-month plan, presented for sign-off.'],
-  ['Week 3', 'Create', 'The first pieces get made: a shoot, a design, a page. Every detail planned with you in mind.'],
+  ['Week 3', 'Create', 'The first pieces get made: a shoot, a design, a page, built from your team’s own stories.'],
   ['Week 4', 'Live', 'The first work goes out, then the rhythm begins.'],
 ];
 ---
@@ -57,7 +57,7 @@ const days = [
     </div>
     <div>
       <h1>Agency expertise.<br>In-house commitment.</h1>
-      <p class="sub">Branding, content and social media marketing, run by one team every month.</p>
+      <p class="sub">Branding, content and social media marketing that starts inside your business,<br>with the people who know it best.</p>
       <div class="hero-acts"><a class="btn" href="#services">Start here</a></div>
       <ul class="loc">{settings.areas.map((a) => <li>{a}</li>)}</ul>
     </div>
@@ -66,7 +66,7 @@ const days = [
 
   <section class="statement">
     <div class="wrap">
-      <p class="do-h" style="margin-top:0;max-width:46ch">Crafting your story, building your presence,<br>and driving engagement across<br>every touchpoint.</p>
+      <p class="do-h" style="margin-top:0;max-width:46ch">Your marketing team is bigger than you think.<br>It’s everyone you employ.</p>
       <WorkWithUsButton />
     </div>
   </section>
@@ -74,8 +74,8 @@ const days = [
   <section class="svc" id="services" aria-labelledby="svc-h">
     <div class="wrap" style="display:grid;gap:36px">
       <div class="svc-lead">
-        <h2 id="svc-h">Every service starts with your story.</h2>
-        <p>Whether we’re delivering one specific service or your complete strategy, we ensure every element aligns with your vision.</p>
+        <h2 id="svc-h">Good marketing starts in the staff kitchen.</h2>
+        <p>Before we make anything, we check that your team knows what your company stands for and where it’s heading. A story your people believe is one your customers will believe too.</p>
       </div>
       <div class="svc-grid">
         {SERVICES.map((s, i) => (
@@ -99,8 +99,8 @@ const days = [
 
   <section class="reels" aria-labelledby="reels-h">
     <div class="wrap reels-head">
-      <h2 id="reels-h">Made to stop the scroll.</h2>
-      <p>Your complete content engine - reels and video scripted, filmed, edited, posted, and then measured.</p>
+      <h2 id="reels-h">Made with the people behind the business.</h2>
+      <p>Reels and video scripted, filmed, edited, posted and measured, with your team’s own stories at the heart of them.</p>
     </div>
     <div class="reel-rail" id="reelrail">
       {REELS.map((r, i) => (
@@ -115,9 +115,9 @@ const days = [
   <section class="time">
     <div class="wrap">
       <div class="grid">
-        <h2 class="big">In sync.<span>Always.</span></h2>
+        <h2 class="big">One story.<span>The whole company.</span></h2>
         <div style="display:grid;gap:26px">
-          <p style="font-size:18px;color:var(--mute);max-width:42ch">Most agencies check in once a month. We stay close, because the better we know your business, the better the work. When things change for you, we change with you, at a pace that suits you.</p>
+          <p style="font-size:18px;color:var(--mute);max-width:42ch">In most companies, marketing sits in one corner while the best stories happen everywhere else. We give the whole company a part to play, so whoever leads your marketing, your own team, you or us, has the whole business behind them. When things change for you, we change with you.</p>
         </div>
       </div>
     </div>
@@ -126,7 +126,7 @@ const days = [
   <section class="method" id="method">
     <div class="wrap head">
       <h2>The House Method</h2>
-      <p>Brand, content and execution are how we think. The House Method is how the work actually gets done and it gets done well.</p>
+      <p>Everyone in your business can contribute to the story. Brand, content and execution are how we think; the House Method is how the work gets done.</p>
     </div>
     <div class="cols">
       <div class="steps">
@@ -154,7 +154,7 @@ const days = [
   <section class="statement" style="border-top:1px solid var(--rule);padding-bottom:clamp(56px,6.5vw,100px)">
     <div class="wrap">
       <p>{sectors.map((w, i) => <><span class="w" style={`--i:${i}`}>{w}</span>{' '}</>)}</p>
-      <small>Different sectors, same way of working: we learn your business first, then tell its story.</small>
+      <small>Different sectors, same starting point: the people inside the business and what they believe in.</small>
     </div>
   </section>
 
@@ -171,7 +171,7 @@ const days = [
   <section class="statement" id="work" style="border-top:1px solid var(--rule);padding-top:clamp(68px,8vw,116px);padding-bottom:clamp(32px,4vw,56px)">
     <div class="wrap">
       <h2 class="stmt-h"><span class="w" style="--i:0">Client</span> <span class="w" style="--i:1">stories</span></h2>
-      <small>Inside the strategic storytelling and design systems we’ve engineered.</small>
+      <small>Inside the stories we found in each client’s team, and how they became part of the work.</small>
     </div>
   </section>
 
