@@ -3,6 +3,9 @@
 
 export const SITE = {
   name: 'House of Dimah',
+  // Visit stats + Google: filled in once the accounts exist (2026-12-15)
+  plausibleScript: 'https://plausible.io/js/pa-xYswY-AeqDC6mHb7kmvY2.js', // from Plausible's install snippet
+  gscVerification: '', // content value of Google Search Console's HTML-tag verification
   url: 'https://houseofdimah.co.uk',
   email: 'hello@houseofdimah.co.uk',
   // shown in the footer and given to Google; must match the Google Business Profile
@@ -25,7 +28,8 @@ export const SITE = {
     companyNumber: '17578625', // Companies House, incorporated 12 Nov 2026 (England and Wales)
     registeredOffice: '', // kept off the site on purpose (2026-11-21)
     icoNumber: 'ZC303084', // ICO registration number (application C2087679, paid 14 Nov 2026)
-    updated: '26 November 2026',
+    updated: '26 November 2026', // terms page
+    privacyUpdated: '15 December 2026', // Plausible added
   },
   areas: ['London', 'Hampshire', 'Dorset'],
   // TODO: real profile links before launch (V9 still has them as "#")

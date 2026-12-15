@@ -5,7 +5,7 @@ import { SITE } from '../../data/site';
 // Facts it relies on (keep in step if the site changes): Netlify hosting + Netlify Forms ("start", "brand-audit"),
 // Brand Check answers stay in the browser unless an audit is requested, results PDF made on the device,
 // client project pages + voice notes (Netlify, Whisper locally, Claude summaries; recordings deleted within 90 days),
-// Google Calendar booking page, images served from Sanity's CDN, fonts self-hosted, no analytics, no ad trackers.
+// Google Calendar booking page, images served from Sanity's CDN, fonts self-hosted, Plausible cookieless analytics (production only), no ad trackers.
 const L = SITE.legal;
 const title = 'Privacy notice | House of Dimah';
 const description = 'How House of Dimah collects, uses and looks after personal information when you use our website or get in touch.';
@@ -14,7 +14,7 @@ const description = 'How House of Dimah collects, uses and looks after personal 
   <article class="inner legal">
     <div class="wrap">
       <h1>Privacy notice</h1>
-      <p class="lede">What we collect when you use this website or get in touch, why, and what you can ask us to do with it. Last updated {L.updated}.</p>
+      <p class="lede">What we collect when you use this website or get in touch, why, and what you can ask us to do with it. Last updated {L.privacyUpdated}.</p>
 
       <h2>Who we are</h2>
       <p>This website is run by {L.company}{L.companyNumber && <>, a company registered in England and Wales (company number {L.companyNumber})</>}{L.registeredOffice && <>, registered office {L.registeredOffice}</>}. In this notice, "we", "us" and "our" mean {L.company}.</p>
@@ -33,7 +33,7 @@ const description = 'How House of Dimah collects, uses and looks after personal 
       <p>We may give you a private project page where you can listen to updates, tick off next steps and send us a voice note. When you use it, we receive your ticks and any answers you choose, when you opened the page and played an update, and any voice recordings you send. You may also send us voice notes by WhatsApp.</p>
       <p>We turn voice notes into text on our own computer, then use an AI assistant (Claude, made by Anthropic) to summarise the decisions and next steps so nothing you tell us gets missed. A person at House of Dimah always reads the summary and replies to you. We do not use your voice to identify you, and we do not use your recordings or transcripts to train AI.</p>
       <h3>When you visit the website</h3>
-      <p>Like every website, our host (Netlify) keeps basic technical logs: your IP address, browser type, the pages you request and when. Some images load from our content service (Sanity), which sees the same kind of request information. We do not use analytics, advertising or tracking tools, and we do not build profiles of visitors.</p>
+      <p>Like every website, our host (Netlify) keeps basic technical logs: your IP address, browser type, the pages you request and when. Some images load from our content service (Sanity), which sees the same kind of request information. We count visits with Plausible Analytics, which does not use cookies and does not collect or store personal information: it tells us how many people visit, which pages they read, roughly which country they are in, what kind of device they use and which site sent them. It cannot identify you or follow you to other websites. We do not use advertising or tracking tools, and we do not build profiles of visitors.</p>
 
       <h2>Why we use it, and on what basis</h2>
       <ul>
@@ -52,6 +52,7 @@ const description = 'How House of Dimah collects, uses and looks after personal 
         <li><strong>WhatsApp (Meta)</strong>: if you choose to message or send voice notes to us there.</li>
         <li><strong>Google</strong>: our email, calendar and booking page (Google Workspace).</li>
         <li><strong>Sanity</strong>: stores and serves some of the website's content and images.</li>
+        <li><strong>Plausible Analytics</strong>: counts website visits without cookies or personal information, on servers in the European Union.</li>
       </ul>
       <p>Some of these providers are based in, or use servers in, the United States. Where information goes outside the UK, it is protected by the safeguards the law requires, such as the UK International Data Transfer Addendum or the UK-US data bridge.</p>
       <p>We may also share information if the law requires it, or with professional advisers such as our accountant.</p>
@@ -62,6 +63,7 @@ const description = 'How House of Dimah collects, uses and looks after personal 
         <li>Client records: for as long as we work together and then six years, to meet tax and legal requirements.</li>
         <li>Client voice recordings: deleted within 90 days of receiving them, once we have written up what you told us. The written notes become part of your client records. You can ask us to delete a recording sooner.</li>
         <li>Website technical logs: kept by Netlify for a short period under its own retention rules.</li>
+        <li>Visit statistics: Plausible keeps only totals (visits, pages, countries, devices, referring sites), never anything that identifies you.</li>
       </ul>
 
       <h2>Your rights</h2>
@@ -77,7 +79,7 @@ const description = 'How House of Dimah collects, uses and looks after personal 
       <p>If you are unhappy with how we have handled your information, please tell us first so we can put it right. You can also complain to the Information Commissioner's Office at <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">ico.org.uk/make-a-complaint</a> or on 0303 123 1113.</p>
 
       <h2 id="cookies">Cookies and similar technology</h2>
-      <p>We do not use cookies for analytics, advertising or tracking, so we do not show a cookie banner. If you switch the site between light and dark mode, your browser remembers that choice on your own device so the site stays the way you set it. That is the only thing the site stores, and it never leaves your device.</p>
+      <p>We do not use cookies for analytics, advertising or tracking, so we do not show a cookie banner. Our visit counter (Plausible) works without cookies and stores nothing on your device. If you switch the site between light and dark mode, your browser remembers that choice on your own device so the site stays the way you set it. That is the only thing the site stores, and it never leaves your device.</p>
       <p>The Google booking page, which opens on Google's own site, uses Google's cookies under Google's privacy policy.</p>
 
       <h2>Changes to this notice</h2>
